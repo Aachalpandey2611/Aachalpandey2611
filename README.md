@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aachal%20Pandey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20Secure%20%26%20Intelligent%20AI%20Systems&descAlignY=55&descAlign=50" width="100%"/>
+# 👋 Hi, I'm Aachal Pandey
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E75480&center=true&width=650&lines=AI+Engineer+%7C+Full+Stack+Developer;Building+Intelligent+AI+Products;Generative+AI+%E2%80%A2+RAG+%E2%80%A2+MERN;SDE+Intern+%40+Jio+Platforms" alt="Typing SVG"/>
+### AI Engineer | Full Stack Developer
+**Building Intelligent AI Products | Generative AI • RAG • MERN**
+🚀 SDE Intern @ Jio Platforms
 
 <br/>
 
@@ -117,7 +119,7 @@ Vector-based retrieval pipelines for low-latency search, LLMs integrated with cu
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Aachalpandey2611&show_icons=true&theme=radical&hide_border=true&count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aachalpandey2611&theme=radical&hide_border=true" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=Aachalpandey2611&theme=radical&hide_border=true" width="49%"/>
 </div>
 
 <div align="center">
